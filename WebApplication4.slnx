@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="../WebApplication3/WebApplication3.slnx" />
+    <File Path="../WebApplication3/WebApplication3/Controllers/Personalinfocontroller.cs" />
+  </Folder>
+  <Project Path="WebApplication4/WebApplication4.csproj" />
+</Solution>
